@@ -1,8 +1,17 @@
 # IoT Webcam Drive Uploader
 
-Program Python yang mengambil gambar dari webcam setiap 5 menit dan mengunggahnya otomatis ke Google Drive. Tugas 14 mata kuliah IoT, kelompok AquaSense.
+Program Python yang mengambil gambar dari webcam setiap 5 menit dan mengunggahnya otomatis ke Google Drive. Tugas 14 mata kuliah IoT.
 
 Gambar yang gagal diunggah tidak hilang. Gambar disimpan dulu di `captures/pending/` dan dikirim ulang di siklus berikutnya.
+
+## Identitas
+
+| Data        | Isi                              |
+| ----------- | -------------------------------- |
+| Nama        | Eko Muchamad Haryono             |
+| NIM         | 0110223079                       |
+| Kelompok    | AquaSense - Automatic Rain Gauge |
+| Mata kuliah | IoT, Kelas Senin                 |
 
 ## Kebutuhan
 
