@@ -1,0 +1,20 @@
+# Konfigurasi lokal
+.env
+
+# Data login Google, jangan diunggah ke GitHub
+credentials/*
+!credentials/.gitkeep
+
+# Hasil program
+captures/
+logs/
+
+# Catatan dan panduan pribadi, hanya untuk dibaca di laptop
+offline/
+docs/panduan-google-auth-platform.html
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
